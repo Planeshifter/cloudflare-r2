@@ -1,0 +1,21 @@
+{
+  "name": "cloudflare-r2-demo",
+  "version": "1.0.0",
+  "description": "Minimal Node.js application demonstrating Cloudflare R2 storage usage",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cloudflare",
+    "r2",
+    "s3",
+    "storage"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "dotenv": "^16.4.5"
+  }
+}
